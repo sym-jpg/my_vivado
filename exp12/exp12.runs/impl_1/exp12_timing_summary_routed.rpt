@@ -1,0 +1,1178 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Sun Dec 24 19:50:46 2023
+| Host         : LAPTOP-1KQBGA1A running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -report_unconstrained -file exp12_timing_summary_routed.rpt -pb exp12_timing_summary_routed.pb -rpx exp12_timing_summary_routed.rpx -warn_on_violation
+| Design       : exp12
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity          Description                  Violations  
+---------  ----------------  ---------------------------  ----------  
+TIMING-17  Critical Warning  Non-clocked sequential cell  550         
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (550)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (2429)
+5. checking no_input_delay (0)
+6. checking no_output_delay (14)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (550)
+--------------------------
+ There are 199 register/latch pins with no clock driven by root clock pin: clock (HIGH)
+
+ There are 226 register/latch pins with no clock driven by root clock pin: cpuclk/clkout_reg/Q (HIGH)
+
+ There are 32 register/latch pins with no clock driven by root clock pin: flagclk/clkout_reg/Q (HIGH)
+
+ There are 29 register/latch pins with no clock driven by root clock pin: my_clk/clkout_reg/Q (HIGH)
+
+ There are 32 register/latch pins with no clock driven by root clock pin: my_clk3/clkout_reg/Q (HIGH)
+
+ There are 32 register/latch pins with no clock driven by root clock pin: my_clk4/clkout_reg/Q (HIGH)
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (2429)
+---------------------------------------------------
+ There are 2429 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (14)
+--------------------------------
+ There are 14 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+        inf        0.000                      0                 2443          inf        0.000                      0                 2443           NA           NA                      NA                    NA  
+
+
+There are no user specified timing constraints.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay          2443 Endpoints
+Min Delay          2443 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.661ns  (logic 5.057ns (14.590%)  route 29.604ns (85.410%))
+  Logic Levels:           25  (CARRY4=8 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.329    27.080 r  mycpu/next_pc_carry__1/O[3]
+                         net (fo=2, routed)           1.079    28.159    mycpu/next_pc[11]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.306    28.465 r  mycpu/instrmem_i_5/O
+                         net (fo=11, routed)          6.196    34.661    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/addra[9]
+    RAMB36_X0Y2          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.382ns  (logic 5.187ns (15.086%)  route 29.195ns (84.914%))
+  Logic Levels:           26  (CARRY4=9 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.348    27.213 r  mycpu/next_pc_carry__2/O[1]
+                         net (fo=2, routed)           1.185    28.398    mycpu/next_pc[13]
+    SLICE_X61Y71         LUT2 (Prop_lut2_I0_O)        0.303    28.701 r  mycpu/instrmem_i_3/O
+                         net (fo=11, routed)          5.681    34.382    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/addra[11]
+    RAMB36_X0Y2          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.323ns  (logic 5.057ns (14.734%)  route 29.266ns (85.266%))
+  Logic Levels:           25  (CARRY4=8 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.329    27.080 r  mycpu/next_pc_carry__1/O[3]
+                         net (fo=2, routed)           1.079    28.159    mycpu/next_pc[11]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.306    28.465 r  mycpu/instrmem_i_5/O
+                         net (fo=11, routed)          5.858    34.323    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/addra[9]
+    RAMB36_X0Y3          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.097ns  (logic 5.446ns (15.972%)  route 28.651ns (84.028%))
+  Logic Levels:           27  (CARRY4=9 FDRE=1 LUT2=3 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    27.121 r  mycpu/next_pc_carry__2/O[2]
+                         net (fo=2, routed)           1.235    28.356    mycpu/next_pc[14]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.326    28.682 r  mycpu/instrmem_i_2/O
+                         net (fo=7, routed)           3.616    32.298    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[11].ram.r/prim_init.ram/addra[12]
+    SLICE_X14Y37         LUT2 (Prop_lut2_I0_O)        0.328    32.626 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[11].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram_i_1/O
+                         net (fo=3, routed)           1.471    34.097    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/ramloop[5].ram.ram_ena
+    RAMB36_X0Y3          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.074ns  (logic 5.057ns (14.841%)  route 29.017ns (85.159%))
+  Logic Levels:           25  (CARRY4=8 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.329    27.080 r  mycpu/next_pc_carry__1/O[3]
+                         net (fo=2, routed)           1.079    28.159    mycpu/next_pc[11]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.306    28.465 r  mycpu/instrmem_i_5/O
+                         net (fo=11, routed)          5.608    34.074    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/addra[9]
+    RAMB36_X0Y9          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[8].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.067ns  (logic 5.187ns (15.226%)  route 28.880ns (84.774%))
+  Logic Levels:           26  (CARRY4=9 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.348    27.213 r  mycpu/next_pc_carry__2/O[1]
+                         net (fo=2, routed)           1.185    28.398    mycpu/next_pc[13]
+    SLICE_X61Y71         LUT2 (Prop_lut2_I0_O)        0.303    28.701 r  mycpu/instrmem_i_3/O
+                         net (fo=11, routed)          5.365    34.067    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[8].ram.r/prim_init.ram/addra[11]
+    RAMB36_X0Y8          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[8].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        34.044ns  (logic 5.187ns (15.236%)  route 28.857ns (84.764%))
+  Logic Levels:           26  (CARRY4=9 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.348    27.213 r  mycpu/next_pc_carry__2/O[1]
+                         net (fo=2, routed)           1.185    28.398    mycpu/next_pc[13]
+    SLICE_X61Y71         LUT2 (Prop_lut2_I0_O)        0.303    28.701 r  mycpu/instrmem_i_3/O
+                         net (fo=11, routed)          5.343    34.044    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/addra[11]
+    RAMB36_X0Y3          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[5].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        33.971ns  (logic 5.446ns (16.031%)  route 28.525ns (83.969%))
+  Logic Levels:           27  (CARRY4=9 FDRE=1 LUT2=3 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    27.121 f  mycpu/next_pc_carry__2/O[2]
+                         net (fo=2, routed)           1.235    28.356    mycpu/next_pc[14]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.326    28.682 f  mycpu/instrmem_i_2/O
+                         net (fo=7, routed)           3.480    32.161    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[10].ram.r/prim_init.ram/addra[12]
+    SLICE_X14Y30         LUT2 (Prop_lut2_I0_O)        0.328    32.489 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[10].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram_i_1__0/O
+                         net (fo=3, routed)           1.481    33.971    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/ramloop[4].ram.ram_ena
+    RAMB36_X0Y9          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[7].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        33.964ns  (logic 5.446ns (16.034%)  route 28.518ns (83.966%))
+  Logic Levels:           27  (CARRY4=9 FDRE=1 LUT2=3 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.865 r  mycpu/next_pc_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    26.865    mycpu/next_pc_carry__1_n_0
+    SLICE_X61Y77         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    27.121 f  mycpu/next_pc_carry__2/O[2]
+                         net (fo=2, routed)           1.235    28.356    mycpu/next_pc[14]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.326    28.682 f  mycpu/instrmem_i_2/O
+                         net (fo=7, routed)           3.480    32.161    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[10].ram.r/prim_init.ram/addra[12]
+    SLICE_X14Y30         LUT2 (Prop_lut2_I0_O)        0.328    32.489 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[10].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram_i_1__0/O
+                         net (fo=3, routed)           1.475    33.964    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/ramloop[4].ram.ram_ena
+    RAMB36_X0Y2          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ENARDEN
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[11]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        33.759ns  (logic 5.009ns (14.837%)  route 28.750ns (85.163%))
+  Logic Levels:           25  (CARRY4=8 FDRE=1 LUT2=2 LUT5=4 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y43          FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/C
+    SLICE_X8Y43          FDRE (Prop_fdre_C_Q)         0.524     0.524 f  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[0]/Q
+                         net (fo=27, routed)          3.120     3.644    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe_d1[0]
+    SLICE_X8Y15          LUT6 (Prop_lut6_I0_O)        0.124     3.768 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/douta[5]_INST_0/O
+                         net (fo=54, routed)          5.631     9.399    mycpu/my_alu/myadder/douta[3]
+    SLICE_X55Y79         LUT5 (Prop_lut5_I4_O)        0.124     9.523 r  mycpu/my_alu/myadder/next_pc_carry_i_22/O
+                         net (fo=6, routed)           0.814    10.337    datamem/mymem/ExtOP1__2
+    SLICE_X54Y80         LUT6 (Prop_lut6_I1_O)        0.124    10.461 r  datamem/mymem/ram_reg_0_0_i_124/O
+                         net (fo=21, routed)          0.613    11.073    mycpu/my_alu/myadder/letter_reg_i_63[0]
+    SLICE_X57Y80         LUT6 (Prop_lut6_I0_O)        0.124    11.197 r  mycpu/my_alu/myadder/ram_reg_0_0_i_295/O
+                         net (fo=35, routed)          1.239    12.436    mycpu/myregfile/add_or_sub
+    SLICE_X59Y75         LUT2 (Prop_lut2_I1_O)        0.124    12.560 r  mycpu/myregfile/ram_reg_0_0_i_451/O
+                         net (fo=1, routed)           0.544    13.105    mycpu/myregfile/ram_reg_0_0_i_451_n_0
+    SLICE_X59Y76         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.580    13.685 r  mycpu/myregfile/ram_reg_0_0_i_259/CO[3]
+                         net (fo=1, routed)           0.000    13.685    mycpu/myregfile/ram_reg_0_0_i_259_n_0
+    SLICE_X59Y77         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.799 r  mycpu/myregfile/ram_reg_0_0_i_227/CO[3]
+                         net (fo=1, routed)           0.000    13.799    mycpu/myregfile/ram_reg_0_0_i_227_n_0
+    SLICE_X59Y78         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    13.913 r  mycpu/myregfile/ram_reg_0_0_i_197/CO[3]
+                         net (fo=1, routed)           0.000    13.913    mycpu/myregfile/ram_reg_0_0_i_197_n_0
+    SLICE_X59Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    14.027 r  mycpu/myregfile/ram_reg_0_0_i_111/CO[3]
+                         net (fo=1, routed)           0.000    14.027    mycpu/myregfile/ram_reg_0_0_i_111_n_0
+    SLICE_X59Y80         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313    14.340 f  mycpu/myregfile/ram_reg_0_0_i_25/O[3]
+                         net (fo=2, routed)           1.162    15.501    mycpu/myregfile/ram_reg_0_0_i_25_n_4
+    SLICE_X58Y81         LUT6 (Prop_lut6_I1_O)        0.306    15.807 f  mycpu/myregfile/letter_reg_i_81/O
+                         net (fo=1, routed)           0.812    16.620    mycpu/myregfile/letter_reg_i_81_n_0
+    SLICE_X58Y82         LUT5 (Prop_lut5_I0_O)        0.124    16.744 f  mycpu/myregfile/letter_reg_i_66/O
+                         net (fo=2, routed)           1.039    17.783    mycpu/myregfile/regs_reg_r1_0_31_24_29_i_40_0
+    SLICE_X58Y80         LUT6 (Prop_lut6_I4_O)        0.124    17.907 f  mycpu/myregfile/letter_reg_i_45/O
+                         net (fo=2, routed)           0.993    18.901    mycpu/myregfile/less
+    SLICE_X63Y79         LUT6 (Prop_lut6_I0_O)        0.124    19.025 f  mycpu/myregfile/letter_reg_i_27/O
+                         net (fo=1, routed)           0.817    19.842    mycpu/myregfile/letter_reg_i_27_n_0
+    SLICE_X64Y80         LUT6 (Prop_lut6_I0_O)        0.124    19.966 f  mycpu/myregfile/letter_reg_i_14/O
+                         net (fo=7, routed)           1.328    21.293    mycpu/myregfile/memaddr[0]
+    SLICE_X70Y77         LUT5 (Prop_lut5_I0_O)        0.124    21.417 f  mycpu/myregfile/next_pc_carry_i_31/O
+                         net (fo=1, routed)           0.286    21.704    mycpu/myregfile/next_pc_carry_i_31_n_0
+    SLICE_X70Y77         LUT6 (Prop_lut6_I3_O)        0.124    21.828 f  mycpu/myregfile/next_pc_carry_i_28/O
+                         net (fo=1, routed)           0.789    22.617    mycpu/myregfile/next_pc_carry_i_28_n_0
+    SLICE_X68Y77         LUT6 (Prop_lut6_I5_O)        0.124    22.741 r  mycpu/myregfile/next_pc_carry_i_20/O
+                         net (fo=1, routed)           0.802    23.543    mycpu/myregfile/next_pc_carry_i_20_n_0
+    SLICE_X63Y77         LUT6 (Prop_lut6_I0_O)        0.124    23.667 r  mycpu/myregfile/next_pc_carry_i_11/O
+                         net (fo=63, routed)          1.923    25.590    mycpu/myregfile/PCAsrc
+    SLICE_X60Y74         LUT5 (Prop_lut5_I4_O)        0.124    25.714 r  mycpu/myregfile/next_pc_carry_i_3/O
+                         net (fo=1, routed)           0.407    26.121    mycpu/pc_adder_op1[1]
+    SLICE_X61Y74         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.507    26.628 r  mycpu/next_pc_carry/CO[3]
+                         net (fo=1, routed)           0.009    26.637    mycpu/next_pc_carry_n_0
+    SLICE_X61Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    26.751 r  mycpu/next_pc_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    26.751    mycpu/next_pc_carry__0_n_0
+    SLICE_X61Y76         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    27.007 r  mycpu/next_pc_carry__1/O[2]
+                         net (fo=2, routed)           1.049    28.057    mycpu/next_pc[10]
+    SLICE_X60Y71         LUT2 (Prop_lut2_I0_O)        0.331    28.388 r  mycpu/instrmem_i_6/O
+                         net (fo=11, routed)          5.372    33.759    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/addra[8]
+    RAMB36_X0Y2          RAMB36E1                                     r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/prim_init.ram/DEVICE_7SERIES.NO_BMM_INFO.SP.SIMPLE_PRIM36.ram/ADDRARDADDR[11]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[2]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.261ns  (logic 0.146ns (55.975%)  route 0.115ns (44.025%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y43         FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[2]/C
+    SLICE_X22Y43         FDRE (Prop_fdre_C_Q)         0.146     0.146 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[2]/Q
+                         net (fo=1, routed)           0.115     0.261    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe[2]
+    SLICE_X22Y43         FDRE                                         r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[1]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[1]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.271ns  (logic 0.146ns (53.899%)  route 0.125ns (46.101%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y43         FDRE                         0.000     0.000 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[1]/C
+    SLICE_X22Y43         FDRE (Prop_fdre_C_Q)         0.146     0.146 r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_sel_reg.ce_pri.sel_pipe_reg[1]/Q
+                         net (fo=1, routed)           0.125     0.271    instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/sel_pipe[1]
+    SLICE_X22Y43         FDRE                                         r  instrmem/U0/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/has_mux_a.A/no_softecc_norm_sel2.has_mem_regs.WITHOUT_ECC_PIPE.ce_pri.sel_pipe_d1_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clock_time_reg[2][30]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            tmemdataout_reg[30]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.312ns  (logic 0.191ns (61.233%)  route 0.121ns (38.767%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y78         FDRE                         0.000     0.000 r  clock_time_reg[2][30]/C
+    SLICE_X48Y78         FDRE (Prop_fdre_C_Q)         0.146     0.146 r  clock_time_reg[2][30]/Q
+                         net (fo=2, routed)           0.121     0.267    mycpu/myregfile/clock_time_reg[2][30]
+    SLICE_X49Y79         LUT6 (Prop_lut6_I3_O)        0.045     0.312 r  mycpu/myregfile/tmemdataout[30]_i_1/O
+                         net (fo=1, routed)           0.000     0.312    mycpu_n_111
+    SLICE_X49Y79         FDRE                                         r  tmemdataout_reg[30]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 myvga/y_cnt_reg[3]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            myvga/y_cnt_reg[6]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.316ns  (logic 0.191ns (60.358%)  route 0.125ns (39.642%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y117        FDRE                         0.000     0.000 r  myvga/y_cnt_reg[3]/C
+    SLICE_X59Y117        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  myvga/y_cnt_reg[3]/Q
+                         net (fo=7, routed)           0.125     0.271    myvga/y_cnt_reg[3]
+    SLICE_X58Y117        LUT6 (Prop_lut6_I3_O)        0.045     0.316 r  myvga/y_cnt[6]_i_1/O
+                         net (fo=1, routed)           0.000     0.316    myvga/y_cnt[6]_i_1_n_0
+    SLICE_X58Y117        FDRE                                         r  myvga/y_cnt_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clock_time_reg[2][27]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            tmemdataout_reg[27]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.317ns  (logic 0.191ns (60.232%)  route 0.126ns (39.768%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y77         FDRE                         0.000     0.000 r  clock_time_reg[2][27]/C
+    SLICE_X48Y77         FDRE (Prop_fdre_C_Q)         0.146     0.146 r  clock_time_reg[2][27]/Q
+                         net (fo=2, routed)           0.126     0.272    mycpu/myregfile/clock_time_reg[2][27]
+    SLICE_X50Y77         LUT6 (Prop_lut6_I3_O)        0.045     0.317 r  mycpu/myregfile/tmemdataout[27]_i_1/O
+                         net (fo=1, routed)           0.000     0.317    mycpu_n_114
+    SLICE_X50Y77         FDRE                                         r  tmemdataout_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clock_time_reg[2][24]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            tmemdataout_reg[24]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.326ns  (logic 0.191ns (58.636%)  route 0.135ns (41.364%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y77         FDRE                         0.000     0.000 r  clock_time_reg[2][24]/C
+    SLICE_X48Y77         FDRE (Prop_fdre_C_Q)         0.146     0.146 r  clock_time_reg[2][24]/Q
+                         net (fo=2, routed)           0.135     0.281    mycpu/myregfile/clock_time_reg[2][24]
+    SLICE_X50Y77         LUT6 (Prop_lut6_I3_O)        0.045     0.326 r  mycpu/myregfile/tmemdataout[24]_i_1/O
+                         net (fo=1, routed)           0.000     0.326    mycpu_n_117
+    SLICE_X50Y77         FDRE                                         r  tmemdataout_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 myvga/y_cnt_reg[1]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            myvga/y_cnt_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.329ns  (logic 0.212ns (64.344%)  route 0.117ns (35.656%))
+  Logic Levels:           2  (FDRE=1 LUT4=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y117        FDRE                         0.000     0.000 r  myvga/y_cnt_reg[1]/C
+    SLICE_X58Y117        FDRE (Prop_fdre_C_Q)         0.167     0.167 r  myvga/y_cnt_reg[1]/Q
+                         net (fo=9, routed)           0.117     0.284    myvga/y_cnt_reg[1]
+    SLICE_X59Y117        LUT4 (Prop_lut4_I1_O)        0.045     0.329 r  myvga/y_cnt[3]_i_1/O
+                         net (fo=1, routed)           0.000     0.329    myvga/p_0_in[3]
+    SLICE_X59Y117        FDRE                                         r  myvga/y_cnt_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 myvga/y_cnt_reg[1]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            myvga/y_cnt_reg[4]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.332ns  (logic 0.215ns (64.666%)  route 0.117ns (35.334%))
+  Logic Levels:           2  (FDRE=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y117        FDRE                         0.000     0.000 r  myvga/y_cnt_reg[1]/C
+    SLICE_X58Y117        FDRE (Prop_fdre_C_Q)         0.167     0.167 r  myvga/y_cnt_reg[1]/Q
+                         net (fo=9, routed)           0.117     0.284    myvga/y_cnt_reg[1]
+    SLICE_X59Y117        LUT5 (Prop_lut5_I3_O)        0.048     0.332 r  myvga/y_cnt[4]_i_1/O
+                         net (fo=1, routed)           0.000     0.332    myvga/y_cnt[4]_i_1_n_0
+    SLICE_X59Y117        FDRE                                         r  myvga/y_cnt_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 clock_time_reg[0][2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            tmemdataout_reg[2]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.339ns  (logic 0.212ns (62.617%)  route 0.127ns (37.383%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X46Y71         FDRE                         0.000     0.000 r  clock_time_reg[0][2]/C
+    SLICE_X46Y71         FDRE (Prop_fdre_C_Q)         0.167     0.167 r  clock_time_reg[0][2]/Q
+                         net (fo=2, routed)           0.127     0.294    mycpu/myregfile/clock_time_reg[0][2]
+    SLICE_X50Y71         LUT6 (Prop_lut6_I0_O)        0.045     0.339 r  mycpu/myregfile/tmemdataout[2]_i_1/O
+                         net (fo=1, routed)           0.000     0.339    mycpu_n_139
+    SLICE_X50Y71         FDRE                                         r  tmemdataout_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 myvga/y_cnt_reg[7]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            myvga/y_cnt_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.340ns  (logic 0.212ns (62.435%)  route 0.128ns (37.565%))
+  Logic Levels:           2  (FDRE=1 LUT6=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y116        FDRE                         0.000     0.000 r  myvga/y_cnt_reg[7]/C
+    SLICE_X58Y116        FDRE (Prop_fdre_C_Q)         0.167     0.167 f  myvga/y_cnt_reg[7]/Q
+                         net (fo=7, routed)           0.128     0.295    myvga/y_cnt_reg[7]
+    SLICE_X59Y116        LUT6 (Prop_lut6_I2_O)        0.045     0.340 r  myvga/y_cnt[0]_i_1/O
+                         net (fo=1, routed)           0.000     0.340    myvga/y_cnt[0]_i_1_n_0
+    SLICE_X59Y116        FDSE                                         r  myvga/y_cnt_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+

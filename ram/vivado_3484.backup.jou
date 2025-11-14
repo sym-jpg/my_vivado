@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sat Oct 14 23:54:24 2023
+# Process ID: 3484
+# Current directory: E:/my_vivado/ram
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24972 E:\my_vivado\ram\ram.xpr
+# Log file: E:/my_vivado/ram/vivado.log
+# Journal file: E:/my_vivado/ram\vivado.jou
+# Running On: LAPTOP-1KQBGA1A, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 16890 MB
+#-----------------------------------------------------------
+start_gui
+oopen_project E:/my_vivado/ram/ram.xpruupdate_compile_order -fileset sources_1close_project
+open_project E:/my_vivado/adder/adder.xpr
+update_compile_order -fileset sources_1
+close_project
+open_project E:/my_vivado/ram/ram.xpr
+update_compile_order -fileset sources_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {E:/my_vivado/ram/ram.runs/impl_1/final.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {E:/my_vivado/ram/ram.runs/impl_1/final.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]

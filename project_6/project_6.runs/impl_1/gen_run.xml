@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1703508611">
+  <File Type="ROUTE-PWR" Name="mycpu_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="mycpu.tcl"/>
+  <File Type="BITSTR-MMI" Name="mycpu.mmi"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="mycpu_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="mycpu_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="mycpu_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="mycpu_reports.tcl"/>
+  <File Type="OPT-TIMING" Name="mycpu_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="mycpu_opt.dcp"/>
+  <File Type="OPT-DRC" Name="mycpu_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="mycpu.hwdef"/>
+  <File Type="PWROPT-DCP" Name="mycpu_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="mycpu_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="mycpu_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="mycpu_placed.dcp"/>
+  <File Type="PLACE-IO" Name="mycpu_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="mycpu_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="mycpu_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="mycpu_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="mycpu_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="mycpu_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="mycpu_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="mycpu.bin"/>
+  <File Type="PLACE-TIMING" Name="mycpu_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="mycpu_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="mycpu.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="mycpu_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="mycpu_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="mycpu_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="mycpu.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="mycpu_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="mycpu_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="mycpu_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="mycpu_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="mycpu_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="mycpu_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="mycpu_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="mycpu_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="mycpu_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="mycpu_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="mycpu_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="mycpu_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="mycpu_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="mycpu_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="mycpu_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="mycpu_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="mycpu_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="mycpu_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="mycpu_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="mycpu_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="mycpu_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="mycpu_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="mycpu_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="mycpu_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="mycpu_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="mycpu_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="mycpu_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="mycpu.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="mycpu_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="mycpu_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="mycpu.nky"/>
+  <File Type="BITSTR-BMM" Name="mycpu_bd.bmm"/>
+  <File Type="PDI-FILE" Name="mycpu.pdi"/>
+  <File Type="RCFI_FILE" Name="mycpu.rcfi"/>
+  <File Type="CFI_FILE" Name="mycpu.cfi"/>
+  <File Type="RNPI_FILE" Name="mycpu.rnpi"/>
+  <File Type="NPI_FILE" Name="mycpu.npi"/>
+  <File Type="RBD_FILE" Name="mycpu.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="mycpu.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="mycpu.sysdef"/>
+  <File Type="BG-BGN" Name="mycpu.bgn"/>
+  <File Type="BG-DRC" Name="mycpu.drc"/>
+  <File Type="RDI-RDI" Name="mycpu.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="mycpu_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="mycpu_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/clk_gen.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/dmem.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/dmem_ctrl.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/gmem.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/imem.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/ps2_keyboard.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/rv32is.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/vga_ctrl.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/vga_font.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/vmem.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/hex7seg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="C:/Users/lenovo/Desktop/NJU_DigitalDesignProject-master/NJU_DigitalDesignProject-master/hardware_src/quartus_core/mycpu.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mycpu"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../exp12/nexysa7.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/mycpu.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

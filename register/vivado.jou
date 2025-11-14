@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Thu Oct 26 10:39:51 2023
+# Process ID: 65528
+# Current directory: E:/my_vivado/register
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent50480 E:\my_vivado\register\register.xpr
+# Log file: E:/my_vivado/register/vivado.log
+# Journal file: E:/my_vivado/register\vivado.jou
+# Running On: LAPTOP-1KQBGA1A, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 16890 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/my_vivado/register/register.xpr
+update_compile_order -fileset sources_1

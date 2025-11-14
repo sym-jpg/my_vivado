@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+~~~ Begin test case                rv32ui-p-simple~~~
+~~~ OK:test case                rv32ui-p-simple finshed OK at cycle          39.
+~~~ Begin test case                   rv32ui-p-add~~~
+~~~ Begin test case                rv32ui-p-simple~~~
+~~~ OK:test case                rv32ui-p-simple finshed OK at cycle          39.
+~~~ Begin test case                   rv32ui-p-add~~~
+Stopped at time : 10810 ns : File "C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testbench_cpu.v" Line 145
+~~~ ERROR:test case                   rv32ui-p-add finshed with error in cycle         493.
+~~~ Begin test case                  rv32ui-p-addi~~~
+~~~ ERROR:test case                  rv32ui-p-addi finshed with error in cycle         252.
+~~~ Begin test case                   rv32ui-p-and~~~

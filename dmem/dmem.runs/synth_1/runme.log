@@ -1,0 +1,439 @@
+
+*** Running vivado
+    with args -log dmem.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source dmem.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source dmem.tcl -notrace
+create_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 1294.184 ; gain = 9.410
+Command: synth_design -top dmem -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19120
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1294.184 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'dmem' [E:/my_vivado/dmem/dmem.srcs/sources_1/new/dmem.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'dmem' (0#1) [E:/my_vivado/dmem/dmem.srcs/sources_1/new/dmem.v:23]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:13 ; elapsed = 00:00:36 . Memory (MB): peak = 1535.340 ; gain = 241.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1535.340 ; gain = 241.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1535.340 ; gain = 241.156
+
+*** Running vivado
+    with args -log dmem.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source dmem.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source dmem.tcl -notrace
+create_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1293.590 ; gain = 9.781
+Command: synth_design -top dmem -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14564
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1293.590 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'dmem' [E:/my_vivado/dmem/dmem.srcs/sources_1/new/dmem.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'dmem' (0#1) [E:/my_vivado/dmem/dmem.srcs/sources_1/new/dmem.v:23]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:46 ; elapsed = 00:01:45 . Memory (MB): peak = 2500.836 ; gain = 1207.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:52 ; elapsed = 00:02:00 . Memory (MB): peak = 2500.836 ; gain = 1207.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:52 ; elapsed = 00:02:00 . Memory (MB): peak = 2500.836 ; gain = 1207.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:12:23 ; elapsed = 00:45:31 . Memory (MB): peak = 3083.797 ; gain = 1790.207
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1003  
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 5007  
+	   2 Input   32 Bit        Muxes := 7019  
+	   5 Input   32 Bit        Muxes := 2     
+	   2 Input   24 Bit        Muxes := 10    
+	   2 Input   16 Bit        Muxes := 10    
+	   2 Input    8 Bit        Muxes := 1011  
+	   6 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[551][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[551][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[551][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[551][3] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[871][24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[871][25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[871][26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[871][27] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][22] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][23] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][27] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][28] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][29] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[878][31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[457][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][22] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[458][23] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][27] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][28] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][29] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[459][31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][22] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][23] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\ram_reg[143][27] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][0]' (FDE) to 'ram_reg[271][0]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][1]' (FDE) to 'ram_reg[271][1]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][2]' (FDE) to 'ram_reg[271][2]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][3]' (FDE) to 'ram_reg[271][3]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][4]' (FDE) to 'ram_reg[271][4]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][5]' (FDE) to 'ram_reg[271][5]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][6]' (FDE) to 'ram_reg[271][6]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][7]' (FDE) to 'ram_reg[271][7]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][8]' (FDE) to 'ram_reg[271][8]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][9]' (FDE) to 'ram_reg[271][9]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][10]' (FDE) to 'ram_reg[271][10]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][11]' (FDE) to 'ram_reg[271][11]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][12]' (FDE) to 'ram_reg[271][12]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][13]' (FDE) to 'ram_reg[271][13]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][14]' (FDE) to 'ram_reg[271][14]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][15]' (FDE) to 'ram_reg[271][15]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][16]' (FDE) to 'ram_reg[271][16]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][17]' (FDE) to 'ram_reg[271][17]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][18]' (FDE) to 'ram_reg[271][18]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][19]' (FDE) to 'ram_reg[271][19]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][20]' (FDE) to 'ram_reg[271][20]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][21]' (FDE) to 'ram_reg[271][21]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][22]' (FDE) to 'ram_reg[271][22]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][23]' (FDE) to 'ram_reg[271][23]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][24]' (FDE) to 'ram_reg[271][24]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][25]' (FDE) to 'ram_reg[271][25]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][26]' (FDE) to 'ram_reg[271][26]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][27]' (FDE) to 'ram_reg[271][27]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][28]' (FDE) to 'ram_reg[271][28]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][29]' (FDE) to 'ram_reg[271][29]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][30]' (FDE) to 'ram_reg[271][30]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[270][31]' (FDE) to 'ram_reg[271][31]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][0]' (FDE) to 'ram_reg[273][0]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][1]' (FDE) to 'ram_reg[273][1]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][2]' (FDE) to 'ram_reg[273][2]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][3]' (FDE) to 'ram_reg[273][3]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][4]' (FDE) to 'ram_reg[273][4]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][5]' (FDE) to 'ram_reg[273][5]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][6]' (FDE) to 'ram_reg[273][6]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][7]' (FDE) to 'ram_reg[273][7]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][8]' (FDE) to 'ram_reg[273][8]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][9]' (FDE) to 'ram_reg[273][9]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][10]' (FDE) to 'ram_reg[273][10]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][11]' (FDE) to 'ram_reg[273][11]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][12]' (FDE) to 'ram_reg[273][12]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][13]' (FDE) to 'ram_reg[273][13]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][14]' (FDE) to 'ram_reg[273][14]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][15]' (FDE) to 'ram_reg[273][15]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][16]' (FDE) to 'ram_reg[273][16]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][17]' (FDE) to 'ram_reg[273][17]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][18]' (FDE) to 'ram_reg[273][18]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][19]' (FDE) to 'ram_reg[273][19]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][20]' (FDE) to 'ram_reg[273][20]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][21]' (FDE) to 'ram_reg[273][21]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][22]' (FDE) to 'ram_reg[273][22]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][23]' (FDE) to 'ram_reg[273][23]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][24]' (FDE) to 'ram_reg[273][24]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][25]' (FDE) to 'ram_reg[273][25]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][26]' (FDE) to 'ram_reg[273][26]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][27]' (FDE) to 'ram_reg[273][27]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][28]' (FDE) to 'ram_reg[273][28]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][29]' (FDE) to 'ram_reg[273][29]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][30]' (FDE) to 'ram_reg[273][30]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[271][31]' (FDE) to 'ram_reg[273][31]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][0]' (FDE) to 'ram_reg[274][0]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][1]' (FDE) to 'ram_reg[274][1]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][2]' (FDE) to 'ram_reg[274][2]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][3]' (FDE) to 'ram_reg[274][3]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][4]' (FDE) to 'ram_reg[274][4]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][5]' (FDE) to 'ram_reg[274][5]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][6]' (FDE) to 'ram_reg[274][6]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][7]' (FDE) to 'ram_reg[274][7]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][8]' (FDE) to 'ram_reg[274][8]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][9]' (FDE) to 'ram_reg[274][9]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][10]' (FDE) to 'ram_reg[274][10]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][11]' (FDE) to 'ram_reg[274][11]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][12]' (FDE) to 'ram_reg[274][12]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][13]' (FDE) to 'ram_reg[274][13]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][14]' (FDE) to 'ram_reg[274][14]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][15]' (FDE) to 'ram_reg[274][15]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][16]' (FDE) to 'ram_reg[274][16]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][17]' (FDE) to 'ram_reg[274][17]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][18]' (FDE) to 'ram_reg[274][18]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][19]' (FDE) to 'ram_reg[274][19]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][20]' (FDE) to 'ram_reg[274][20]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][21]' (FDE) to 'ram_reg[274][21]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][22]' (FDE) to 'ram_reg[274][22]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][23]' (FDE) to 'ram_reg[274][23]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][24]' (FDE) to 'ram_reg[274][24]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][25]' (FDE) to 'ram_reg[274][25]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][26]' (FDE) to 'ram_reg[274][26]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][27]' (FDE) to 'ram_reg[274][27]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][28]' (FDE) to 'ram_reg[274][28]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][29]' (FDE) to 'ram_reg[274][29]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][30]' (FDE) to 'ram_reg[274][30]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[273][31]' (FDE) to 'ram_reg[274][31]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[274][0]' (FDE) to 'ram_reg[275][0]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[274][1]' (FDE) to 'ram_reg[275][1]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[274][2]' (FDE) to 'ram_reg[275][2]'
+INFO: [Synth 8-3886] merging instance 'ram_reg[274][3]' (FDE) to 'ram_reg[275][3]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:15:01 ; elapsed = 00:51:22 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:15:13 ; elapsed = 00:52:08 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:15:20 ; elapsed = 00:52:21 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:15:30 ; elapsed = 00:52:45 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:15:30 ; elapsed = 00:52:45 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:15:31 ; elapsed = 00:52:49 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:15:31 ; elapsed = 00:52:49 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:15:32 ; elapsed = 00:52:52 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:15:32 ; elapsed = 00:52:53 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |BUFG  |     2|
+|2     |LUT2  |   524|
+|3     |LUT3  |  2963|
+|4     |LUT4  |  1359|
+|5     |LUT5  | 13263|
+|6     |LUT6  | 18409|
+|7     |MUXF7 |  7038|
+|8     |MUXF8 |  1134|
+|9     |FDRE  | 14360|
+|10    |FDSE  |    24|
+|11    |IBUF  |    70|
+|12    |OBUF  |    32|
++------+------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       | 59178|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:15:32 ; elapsed = 00:52:53 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:15:32 ; elapsed = 00:52:53 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+Synthesis Optimization Complete : Time (s): cpu = 00:15:32 ; elapsed = 00:52:53 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 3293.406 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 8172 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'dmem' is not ideal for floorplanning, since the cellview 'dmem' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 3293.406 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: cca546cd
+INFO: [Common 17-83] Releasing license: Synthesis
+220 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:15:38 ; elapsed = 00:53:17 . Memory (MB): peak = 3293.406 ; gain = 1999.816
+INFO: [Common 17-1381] The checkpoint 'E:/my_vivado/dmem/dmem.runs/synth_1/dmem.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:10 ; elapsed = 00:00:33 . Memory (MB): peak = 3293.406 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file dmem_utilization_synth.rpt -pb dmem_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 21 16:05:54 2023...

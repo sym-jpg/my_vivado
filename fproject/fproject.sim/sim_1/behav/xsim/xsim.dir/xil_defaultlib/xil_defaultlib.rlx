@@ -1,0 +1,20 @@
+0.7
+2020.2
+Apr 18 2022
+16:05:34
+C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ROM.v,1703562702,verilog,,C:/Users/lenovo/Desktop/Hardware/VGA_generater/ROM_font.v,,ROM,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ps2_keyboard.v,1702430700,verilog,,C:/Users/lenovo/Desktop/Hardware/rv32ip.v,,ps2_keyboard,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/teanslater.v,1703081932,verilog,,C:/Users/lenovo/Desktop/Hardware/VGA_generater/vga_ctrl.v,,translater,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/Top.v,1703567295,verilog,,C:/Users/lenovo/Desktop/Hardware/public_lib/clkgen.v,,Top,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/VGA_generater/ROM_font.v,1703562903,verilog,,C:/Users/lenovo/Desktop/Hardware/Top.v,,ROM_font,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/VGA_generater/lighter.v,1702432134,verilog,,C:/Users/lenovo/Desktop/Hardware/public_lib/mul_clk.v,,lighter,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/VGA_generater/vga_ctrl.v,1697284422,verilog,,E:/my_vivado/fproject/fproject.srcs/sim_1/new/sim.v,,vga_ctrl,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/public_lib/clkgen.v,1702464416,verilog,,C:/Users/lenovo/Desktop/Hardware/VGA_generater/lighter.v,,clkgen,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/public_lib/mul_clk.v,1697036634,verilog,,C:/Users/lenovo/Desktop/Hardware/public_lib/num_display.v,,mul_clk,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/public_lib/num_display.v,1696904698,verilog,,C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ps2_keyboard.v,,num_display,,,,,,,,
+C:/Users/lenovo/Desktop/Hardware/rv32ip.v,1702466454,verilog,,C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/teanslater.v,,adder;alu;barrel;regfile;rv32ip,,,,,,,,
+E:/my_vivado/fproject/fproject.gen/sources_1/ip/display_RAM/sim/display_RAM.v,1703561489,verilog,,E:/my_vivado/fproject/fproject.gen/sources_1/ip/dmem/sim/dmem.v,,display_RAM,,,,,,,,
+E:/my_vivado/fproject/fproject.gen/sources_1/ip/dmem/sim/dmem.v,1703567350,verilog,,E:/my_vivado/fproject/fproject.gen/sources_1/ip/imem/sim/imem.v,,dmem,,,,,,,,
+E:/my_vivado/fproject/fproject.gen/sources_1/ip/imem/sim/imem.v,1703561259,verilog,,C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ROM.v,,imem,,,,,,,,
+E:/my_vivado/fproject/fproject.sim/sim_1/behav/xsim/glbl.v,1649976174,verilog,,,,glbl,,,,,,,,
+E:/my_vivado/fproject/fproject.srcs/sim_1/new/sim.v,1703568393,verilog,,,,sim,,,,,,,,

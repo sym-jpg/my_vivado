@@ -1,0 +1,11 @@
+0.7
+2020.2
+Apr 18 2022
+16:05:34
+C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/dmem.v,1702310536,verilog,,E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v,,dmem,,,,,,,,
+C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testbench_cpu.v,1702349764,verilog,,,,testbench_cpu,,,,,,,,
+C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testdmem.v,1702310536,verilog,,C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testmem.v,,testdmem,,,,,,,,
+C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testmem.v,1702310537,verilog,,C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testbench_cpu.v,,testmem,,,,,,,,
+C:/Users/lenovo/Desktop/cpu_pipestep/cpu_pipestep/cpu_step.v,1702127290,verilog,,,,cpu_single_vlg_tst,,,,,,,,
+E:/my_vivado/rv32ip/rv32ip.sim/sim_1/behav/xsim/glbl.v,1649976174,verilog,,,,glbl,,,,,,,,
+E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v,1702349615,verilog,,C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testdmem.v,,alu;control;regfile;rv32ip,,,,,,,,

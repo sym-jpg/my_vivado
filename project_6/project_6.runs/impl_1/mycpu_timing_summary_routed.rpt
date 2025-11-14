@@ -1,0 +1,795 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Mon Dec 25 20:52:08 2023
+| Host         : LAPTOP-1KQBGA1A running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -report_unconstrained -file mycpu_timing_summary_routed.rpt -pb mycpu_timing_summary_routed.pb -rpx mycpu_timing_summary_routed.rpx -warn_on_violation
+| Design       : mycpu
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity          Description                                                Violations  
+---------  ----------------  ---------------------------------------------------------  ----------  
+TIMING-17  Critical Warning  Non-clocked sequential cell                                1000        
+SYNTH-5    Warning           Mapped onto distributed RAM because of timing constraints  185         
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (1743)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (8837)
+5. checking no_input_delay (12)
+6. checking no_output_delay (14)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (1743)
+---------------------------
+ There are 1723 register/latch pins with no clock driven by root clock pin: clock (HIGH)
+
+ There are 20 register/latch pins with no clock driven by root clock pin: vga_clkgen/clkout_reg/Q (HIGH)
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (8837)
+---------------------------------------------------
+ There are 8837 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (12)
+-------------------------------
+ There are 12 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (14)
+--------------------------------
+ There are 14 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+        inf        0.000                      0                 8851          inf        0.000                      0                 8851           NA           NA                      NA                    NA  
+
+
+There are no user specified timing constraints.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay          8851 Endpoints
+Min Delay          8851 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_0/ADDRARDADDR[6]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.415ns  (logic 1.961ns (9.157%)  route 19.454ns (90.843%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.484    17.258    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X13Y164        LUT6 (Prop_lut6_I3_O)        0.124    17.382 r  mycpu/doutb_reg_0_i_32/O
+                         net (fo=1, routed)           0.562    17.944    mycpu/myregfile/doutb_reg_7_4
+    SLICE_X15Y164        LUT6 (Prop_lut6_I1_O)        0.124    18.068 r  mycpu/myregfile/doutb_reg_0_i_18/O
+                         net (fo=1, routed)           0.727    18.795    mycpu/myregfile/doutb_reg_0_i_18_n_0
+    SLICE_X14Y164        LUT6 (Prop_lut6_I4_O)        0.124    18.919 r  mycpu/myregfile/doutb_reg_0_i_9/O
+                         net (fo=8, routed)           2.496    21.415    my_imem/ADDRARDADDR[4]
+    RAMB36_X0Y28         RAMB36E1                                     r  my_imem/doutb_reg_0/ADDRARDADDR[6]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_0/ADDRARDADDR[2]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.366ns  (logic 1.961ns (9.178%)  route 19.405ns (90.822%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.516    17.290    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X16Y161        LUT6 (Prop_lut6_I3_O)        0.124    17.414 r  mycpu/doutb_reg_0_i_38/O
+                         net (fo=1, routed)           0.733    18.147    mycpu/myregfile/doutb_reg_7_10
+    SLICE_X20Y162        LUT6 (Prop_lut6_I1_O)        0.124    18.271 r  mycpu/myregfile/doutb_reg_0_i_20/O
+                         net (fo=1, routed)           0.816    19.087    mycpu/myregfile/doutb_reg_0_i_20_n_0
+    SLICE_X18Y162        LUT6 (Prop_lut6_I4_O)        0.124    19.211 r  mycpu/myregfile/doutb_reg_0_i_13/O
+                         net (fo=8, routed)           2.155    21.366    my_imem/ADDRARDADDR[0]
+    RAMB36_X0Y28         RAMB36E1                                     r  my_imem/doutb_reg_0/ADDRARDADDR[2]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_0/ADDRARDADDR[3]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.365ns  (logic 1.961ns (9.179%)  route 19.404ns (90.821%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT5=2 LUT6=8)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.529    17.302    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X16Y161        LUT5 (Prop_lut5_I1_O)        0.124    17.426 r  mycpu/pc[3]_i_4/O
+                         net (fo=1, routed)           0.643    18.069    mycpu/myregfile/data4[1]
+    SLICE_X16Y162        LUT5 (Prop_lut5_I2_O)        0.124    18.193 r  mycpu/myregfile/pc[3]_i_2/O
+                         net (fo=2, routed)           0.500    18.693    mycpu/myregfile/pc[3]_i_2_n_0
+    SLICE_X16Y162        LUT6 (Prop_lut6_I4_O)        0.124    18.817 r  mycpu/myregfile/doutb_reg_0_i_12/O
+                         net (fo=8, routed)           2.548    21.365    my_imem/ADDRARDADDR[1]
+    RAMB36_X0Y28         RAMB36E1                                     r  my_imem/doutb_reg_0/ADDRARDADDR[3]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_0/ADDRARDADDR[12]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.227ns  (logic 2.313ns (10.896%)  route 18.914ns (89.104%))
+  Logic Levels:           13  (FDRE=1 LUT3=1 LUT4=1 LUT5=1 LUT6=9)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          2.972    15.746    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X13Y168        LUT3 (Prop_lut3_I1_O)        0.150    15.896 r  mycpu/pc[12]_i_7/O
+                         net (fo=1, routed)           0.947    16.843    mycpu/EX_pc_branch[12]
+    SLICE_X17Y167        LUT6 (Prop_lut6_I0_O)        0.326    17.169 r  mycpu/pc[12]_i_4/O
+                         net (fo=2, routed)           0.416    17.585    mycpu/myregfile/data4[7]
+    SLICE_X18Y167        LUT5 (Prop_lut5_I2_O)        0.124    17.709 r  mycpu/myregfile/doutb_reg_0_i_15/O
+                         net (fo=1, routed)           0.936    18.645    mycpu/myregfile/doutb_reg_0_i_15_n_0
+    SLICE_X12Y167        LUT6 (Prop_lut6_I4_O)        0.124    18.769 r  mycpu/myregfile/doutb_reg_0_i_3/O
+                         net (fo=8, routed)           2.458    21.227    my_imem/ADDRARDADDR[10]
+    RAMB36_X0Y28         RAMB36E1                                     r  my_imem/doutb_reg_0/ADDRARDADDR[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_1/ADDRARDADDR[6]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.077ns  (logic 1.961ns (9.304%)  route 19.116ns (90.696%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.484    17.258    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X13Y164        LUT6 (Prop_lut6_I3_O)        0.124    17.382 r  mycpu/doutb_reg_0_i_32/O
+                         net (fo=1, routed)           0.562    17.944    mycpu/myregfile/doutb_reg_7_4
+    SLICE_X15Y164        LUT6 (Prop_lut6_I1_O)        0.124    18.068 r  mycpu/myregfile/doutb_reg_0_i_18/O
+                         net (fo=1, routed)           0.727    18.795    mycpu/myregfile/doutb_reg_0_i_18_n_0
+    SLICE_X14Y164        LUT6 (Prop_lut6_I4_O)        0.124    18.919 r  mycpu/myregfile/doutb_reg_0_i_9/O
+                         net (fo=8, routed)           2.158    21.077    my_imem/ADDRARDADDR[4]
+    RAMB36_X0Y29         RAMB36E1                                     r  my_imem/doutb_reg_1/ADDRARDADDR[6]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_1/ADDRARDADDR[2]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.028ns  (logic 1.961ns (9.326%)  route 19.067ns (90.674%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.516    17.290    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X16Y161        LUT6 (Prop_lut6_I3_O)        0.124    17.414 r  mycpu/doutb_reg_0_i_38/O
+                         net (fo=1, routed)           0.733    18.147    mycpu/myregfile/doutb_reg_7_10
+    SLICE_X20Y162        LUT6 (Prop_lut6_I1_O)        0.124    18.271 r  mycpu/myregfile/doutb_reg_0_i_20/O
+                         net (fo=1, routed)           0.816    19.087    mycpu/myregfile/doutb_reg_0_i_20_n_0
+    SLICE_X18Y162        LUT6 (Prop_lut6_I4_O)        0.124    19.211 r  mycpu/myregfile/doutb_reg_0_i_13/O
+                         net (fo=8, routed)           1.817    21.028    my_imem/ADDRARDADDR[0]
+    RAMB36_X0Y29         RAMB36E1                                     r  my_imem/doutb_reg_1/ADDRARDADDR[2]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_7/ADDRARDADDR[2]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.028ns  (logic 1.961ns (9.326%)  route 19.067ns (90.674%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.516    17.290    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X16Y161        LUT6 (Prop_lut6_I3_O)        0.124    17.414 r  mycpu/doutb_reg_0_i_38/O
+                         net (fo=1, routed)           0.733    18.147    mycpu/myregfile/doutb_reg_7_10
+    SLICE_X20Y162        LUT6 (Prop_lut6_I1_O)        0.124    18.271 r  mycpu/myregfile/doutb_reg_0_i_20/O
+                         net (fo=1, routed)           0.816    19.087    mycpu/myregfile/doutb_reg_0_i_20_n_0
+    SLICE_X18Y162        LUT6 (Prop_lut6_I4_O)        0.124    19.211 r  mycpu/myregfile/doutb_reg_0_i_13/O
+                         net (fo=8, routed)           1.817    21.028    my_imem/ADDRARDADDR[0]
+    RAMB36_X0Y35         RAMB36E1                                     r  my_imem/doutb_reg_7/ADDRARDADDR[2]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_1/ADDRARDADDR[3]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        21.027ns  (logic 1.961ns (9.326%)  route 19.066ns (90.674%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT5=2 LUT6=8)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          4.529    17.302    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X16Y161        LUT5 (Prop_lut5_I1_O)        0.124    17.426 r  mycpu/pc[3]_i_4/O
+                         net (fo=1, routed)           0.643    18.069    mycpu/myregfile/data4[1]
+    SLICE_X16Y162        LUT5 (Prop_lut5_I2_O)        0.124    18.193 r  mycpu/myregfile/pc[3]_i_2/O
+                         net (fo=2, routed)           0.500    18.693    mycpu/myregfile/pc[3]_i_2_n_0
+    SLICE_X16Y162        LUT6 (Prop_lut6_I4_O)        0.124    18.817 r  mycpu/myregfile/doutb_reg_0_i_12/O
+                         net (fo=8, routed)           2.210    21.027    my_imem/ADDRARDADDR[1]
+    RAMB36_X0Y29         RAMB36E1                                     r  my_imem/doutb_reg_1/ADDRARDADDR[3]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_1/ADDRARDADDR[12]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        20.889ns  (logic 2.313ns (11.073%)  route 18.576ns (88.927%))
+  Logic Levels:           13  (FDRE=1 LUT3=1 LUT4=1 LUT5=1 LUT6=9)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          2.972    15.746    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X13Y168        LUT3 (Prop_lut3_I1_O)        0.150    15.896 r  mycpu/pc[12]_i_7/O
+                         net (fo=1, routed)           0.947    16.843    mycpu/EX_pc_branch[12]
+    SLICE_X17Y167        LUT6 (Prop_lut6_I0_O)        0.326    17.169 r  mycpu/pc[12]_i_4/O
+                         net (fo=2, routed)           0.416    17.585    mycpu/myregfile/data4[7]
+    SLICE_X18Y167        LUT5 (Prop_lut5_I2_O)        0.124    17.709 r  mycpu/myregfile/doutb_reg_0_i_15/O
+                         net (fo=1, routed)           0.936    18.645    mycpu/myregfile/doutb_reg_0_i_15_n_0
+    SLICE_X12Y167        LUT6 (Prop_lut6_I4_O)        0.124    18.769 r  mycpu/myregfile/doutb_reg_0_i_3/O
+                         net (fo=8, routed)           2.120    20.889    my_imem/ADDRARDADDR[10]
+    RAMB36_X0Y29         RAMB36E1                                     r  my_imem/doutb_reg_1/ADDRARDADDR[12]
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_imem/doutb_reg_0/ADDRARDADDR[8]
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        20.887ns  (logic 1.961ns (9.389%)  route 18.926ns (90.611%))
+  Logic Levels:           12  (FDRE=1 LUT4=1 LUT6=10)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/OF_EX_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.422     0.422 r  mycpu/OF_EX_ALUBsrc_reg[0]/Q
+                         net (fo=136, routed)         3.227     3.649    mycpu/OF_EX_ALUBsrc[0]
+    SLICE_X27Y174        LUT4 (Prop_lut4_I1_O)        0.299     3.948 r  mycpu/EX_M_ALUres[2]_i_6/O
+                         net (fo=47, routed)          2.636     6.584    mycpu/EX_datab[2]
+    SLICE_X27Y165        LUT6 (Prop_lut6_I3_O)        0.124     6.708 f  mycpu/EX_M_ALUres[4]_i_10/O
+                         net (fo=3, routed)           0.526     7.234    mycpu/EX_M_ALUres[4]_i_10_n_0
+    SLICE_X26Y165        LUT6 (Prop_lut6_I0_O)        0.124     7.358 r  mycpu/EX_M_ALUres[31]_i_19/O
+                         net (fo=3, routed)           0.823     8.181    mycpu/EX_M_ALUres[31]_i_19_n_0
+    SLICE_X23Y167        LUT6 (Prop_lut6_I2_O)        0.124     8.305 r  mycpu/EX_M_ALUres[24]_i_12/O
+                         net (fo=13, routed)          1.426     9.732    mycpu/EX_M_ALUres[24]_i_12_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I2_O)        0.124     9.856 f  mycpu/EX_M_ALUres[24]_i_7/O
+                         net (fo=3, routed)           0.839    10.694    mycpu/EX_M_ALUres[24]_i_7_n_0
+    SLICE_X29Y169        LUT6 (Prop_lut6_I4_O)        0.124    10.818 f  mycpu/branch_pred_reg_0_127_1_1_i_13/O
+                         net (fo=1, routed)           0.803    11.621    mycpu/branch_pred_reg_0_127_1_1_i_13_n_0
+    SLICE_X31Y169        LUT6 (Prop_lut6_I4_O)        0.124    11.745 r  mycpu/branch_pred_reg_0_127_1_1_i_4/O
+                         net (fo=1, routed)           0.904    12.650    mycpu/branch_pred_reg_0_127_1_1_i_4_n_0
+    SLICE_X28Y165        LUT6 (Prop_lut6_I3_O)        0.124    12.774 r  mycpu/branch_pred_reg_0_127_1_1_i_1/O
+                         net (fo=58, routed)          3.677    16.451    mycpu/branch_pred_reg_0_127_1_1_i_1_n_0
+    SLICE_X12Y164        LUT6 (Prop_lut6_I3_O)        0.124    16.575 r  mycpu/doutb_reg_0_i_29/O
+                         net (fo=1, routed)           0.791    17.366    mycpu/myregfile/doutb_reg_7_6
+    SLICE_X18Y164        LUT6 (Prop_lut6_I1_O)        0.124    17.490 r  mycpu/myregfile/doutb_reg_0_i_17/O
+                         net (fo=1, routed)           0.676    18.165    mycpu/myregfile/doutb_reg_0_i_17_n_0
+    SLICE_X14Y164        LUT6 (Prop_lut6_I4_O)        0.124    18.289 r  mycpu/myregfile/doutb_reg_0_i_7/O
+                         net (fo=8, routed)           2.598    20.887    my_imem/ADDRARDADDR[6]
+    RAMB36_X0Y28         RAMB36E1                                     r  my_imem/doutb_reg_0/ADDRARDADDR[8]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 mycpu/IF_OF_ALUBsrc_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/OF_EX_ALUBsrc_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.202ns  (logic 0.146ns (72.314%)  route 0.056ns (27.686%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X19Y161        FDRE                         0.000     0.000 r  mycpu/IF_OF_ALUBsrc_reg[0]/C
+    SLICE_X19Y161        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/IF_OF_ALUBsrc_reg[0]/Q
+                         net (fo=1, routed)           0.056     0.202    mycpu/IF_OF_ALUBsrc[0]
+    SLICE_X19Y161        FDRE                                         r  mycpu/OF_EX_ALUBsrc_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/IF_OF_pc_add_imm_reg[22]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/OF_EX_pc_add_imm_reg[22]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.202ns  (logic 0.146ns (72.314%)  route 0.056ns (27.686%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y175        FDRE                         0.000     0.000 r  mycpu/IF_OF_pc_add_imm_reg[22]/C
+    SLICE_X37Y175        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/IF_OF_pc_add_imm_reg[22]/Q
+                         net (fo=1, routed)           0.056     0.202    mycpu/IF_OF_pc_add_imm[22]
+    SLICE_X37Y175        FDRE                                         r  mycpu/OF_EX_pc_add_imm_reg[22]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_rd_reg[3]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/EX_M_rd_reg[3]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.203ns  (logic 0.133ns (65.467%)  route 0.070ns (34.533%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y164        FDRE                         0.000     0.000 r  mycpu/OF_EX_rd_reg[3]/C
+    SLICE_X31Y164        FDRE (Prop_fdre_C_Q)         0.133     0.133 r  mycpu/OF_EX_rd_reg[3]/Q
+                         net (fo=3, routed)           0.070     0.203    mycpu/OF_EX_rd[3]
+    SLICE_X31Y164        FDRE                                         r  mycpu/EX_M_rd_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/IF_OF_ALUctr_reg[1]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/OF_EX_ALUctr_reg[1]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.211ns  (logic 0.146ns (69.085%)  route 0.065ns (30.915%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X22Y158        FDRE                         0.000     0.000 r  mycpu/IF_OF_ALUctr_reg[1]/C
+    SLICE_X22Y158        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/IF_OF_ALUctr_reg[1]/Q
+                         net (fo=1, routed)           0.065     0.211    mycpu/IF_OF_ALUctr[1]
+    SLICE_X22Y158        FDRE                                         r  mycpu/OF_EX_ALUctr_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/OF_EX_rd_reg[2]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/EX_M_rd_reg[2]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.213ns  (logic 0.133ns (62.338%)  route 0.080ns (37.662%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y163        FDRE                         0.000     0.000 r  mycpu/OF_EX_rd_reg[2]/C
+    SLICE_X33Y163        FDRE (Prop_fdre_C_Q)         0.133     0.133 r  mycpu/OF_EX_rd_reg[2]/Q
+                         net (fo=3, routed)           0.080     0.213    mycpu/OF_EX_rd[2]
+    SLICE_X33Y163        FDRE                                         r  mycpu/EX_M_rd_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/IF_OF_pc_add_4_reg[28]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            mycpu/OF_EX_pc_add_4_reg[28]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.235ns  (logic 0.167ns (71.035%)  route 0.068ns (28.965%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X42Y170        FDRE                         0.000     0.000 r  mycpu/IF_OF_pc_add_4_reg[28]/C
+    SLICE_X42Y170        FDRE (Prop_fdre_C_Q)         0.167     0.167 r  mycpu/IF_OF_pc_add_4_reg[28]/Q
+                         net (fo=2, routed)           0.068     0.235    mycpu/IF_OF_pc_add_4[28]
+    SLICE_X42Y170        FDRE                                         r  mycpu/OF_EX_pc_add_4_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/EX_M_ALUres_reg[7]_rep__3/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_C/ADR5
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.246ns  (logic 0.146ns (59.397%)  route 0.100ns (40.603%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y150        FDRE                         0.000     0.000 r  mycpu/EX_M_ALUres_reg[7]_rep__3/C
+    SLICE_X13Y150        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/EX_M_ALUres_reg[7]_rep__3/Q
+                         net (fo=96, routed)          0.100     0.246    my_dmem/in_dmem/ram_reg_256_511_28_28/A5
+    SLICE_X12Y150        RAMS64E                                      r  my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_C/ADR5
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/EX_M_ALUres_reg[7]_rep__3/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_D/ADR5
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.246ns  (logic 0.146ns (59.397%)  route 0.100ns (40.603%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y150        FDRE                         0.000     0.000 r  mycpu/EX_M_ALUres_reg[7]_rep__3/C
+    SLICE_X13Y150        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/EX_M_ALUres_reg[7]_rep__3/Q
+                         net (fo=96, routed)          0.100     0.246    my_dmem/in_dmem/ram_reg_256_511_28_28/A5
+    SLICE_X12Y150        RAMS64E                                      r  my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_D/ADR5
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/EX_M_ALUres_reg[7]_rep__3/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_A/ADR5
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.246ns  (logic 0.146ns (59.397%)  route 0.100ns (40.603%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y150        FDRE                         0.000     0.000 r  mycpu/EX_M_ALUres_reg[7]_rep__3/C
+    SLICE_X13Y150        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/EX_M_ALUres_reg[7]_rep__3/Q
+                         net (fo=96, routed)          0.100     0.246    my_dmem/in_dmem/ram_reg_256_511_28_28/A5
+    SLICE_X12Y150        RAMS64E                                      r  my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_A/ADR5
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 mycpu/EX_M_ALUres_reg[7]_rep__3/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_B/ADR5
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.246ns  (logic 0.146ns (59.397%)  route 0.100ns (40.603%))
+  Logic Levels:           1  (FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y150        FDRE                         0.000     0.000 r  mycpu/EX_M_ALUres_reg[7]_rep__3/C
+    SLICE_X13Y150        FDRE (Prop_fdre_C_Q)         0.146     0.146 r  mycpu/EX_M_ALUres_reg[7]_rep__3/Q
+                         net (fo=96, routed)          0.100     0.246    my_dmem/in_dmem/ram_reg_256_511_28_28/A5
+    SLICE_X12Y150        RAMS64E                                      r  my_dmem/in_dmem/ram_reg_256_511_28_28/RAMS64E_B/ADR5
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+

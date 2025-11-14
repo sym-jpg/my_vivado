@@ -1,0 +1,2 @@
+b_vem.v,verilog,xil_defaultlib,../../../../exp12.gen/sources_1/ip/b_vem/sim/b_vem.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<Checkpoint Version="18" Minor="0">
+	<BUILD_NUMBER Name="3526262"/>
+	<FULL_BUILD Name="SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022"/>
+	<PRODUCT Name="Vivado v2022.1 (64-bit)"/>
+	<Part Name="xc7a100tcsg324-1"/>
+	<BoardPart Name="digilentinc.com:nexys-a7-100t:part0:1.2"/>
+	<Top Name="exp08"/>
+	<DisableAutoIOBuffers Name="0"/>
+	<OutOfContext Name="0"/>
+	<RunGenerated Name="1"/>
+	<HDPlatform Name="0"/>
+	<XPMLIBRARY Name="XPM_CDC"/>
+	<File Type="VERILOG_STUB" Name="exp08_stub.v" ModTime="1699943982"/>
+	<File Type="VHDL_STUB" Name="exp08_stub.vhdl" ModTime="1699943982"/>
+	<File Type="SHAPE" Name="exp08.shape" ModTime="1699943982"/>
+	<File Type="XN" Name="exp08.xn" ModTime="1699943982"/>
+	<File Type="EDIF" Name="exp08.edf" ModTime="1699943982"/>
+	<File Type="INCR" Name="exp08.incr" ModTime="1699943982"/>
+	<File Type="RDA" Name="exp08.rda" ModTime="1699943982"/>
+	<File Type="JSON_RDA" Name="exp08_rda.json" ModTime="1699943982"/>
+	<File Type="WDF" Name="exp08.wdf" ModTime="1699943982"/>
+	<File Type="SYNTH" Name="exp08.synth" ModTime="1699943982"/>
+</Checkpoint>
+

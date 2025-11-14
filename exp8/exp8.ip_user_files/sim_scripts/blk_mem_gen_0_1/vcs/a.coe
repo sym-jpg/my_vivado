@@ -1,0 +1,8 @@
+;VGA Memory Map
+;.COE file with hex coefficients
+;Height: 1,Width: 20
+
+memory_initialization_radix=16;
+memory_initialization_vector=
+
+53,53,53

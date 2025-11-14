@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../fproject.gen/sources_1/ip/display_RAM/sim/display_RAM.v" \
+"../../../../fproject.gen/sources_1/ip/dmem/sim/dmem.v" \
+"../../../../fproject.gen/sources_1/ip/imem/sim/imem.v" \
+"C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ROM.v" \
+"C:/Users/lenovo/Desktop/Hardware/VGA_generater/ROM_font.v" \
+"C:/Users/lenovo/Desktop/Hardware/Top.v" \
+"C:/Users/lenovo/Desktop/Hardware/public_lib/clkgen.v" \
+"C:/Users/lenovo/Desktop/Hardware/VGA_generater/lighter.v" \
+"C:/Users/lenovo/Desktop/Hardware/public_lib/mul_clk.v" \
+"C:/Users/lenovo/Desktop/Hardware/public_lib/num_display.v" \
+"C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/ps2_keyboard.v" \
+"C:/Users/lenovo/Desktop/Hardware/rv32ip.v" \
+"C:/Users/lenovo/Desktop/Hardware/Keyboard_generater/teanslater.v" \
+"C:/Users/lenovo/Desktop/Hardware/VGA_generater/vga_ctrl.v" \
+"../../../../fproject.srcs/sim_1/new/sim.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

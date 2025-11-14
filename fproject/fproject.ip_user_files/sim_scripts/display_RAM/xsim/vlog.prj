@@ -1,0 +1,6 @@
+verilog xil_defaultlib  \
+"../../../../fproject.gen/sources_1/ip/display_RAM/sim/display_RAM.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

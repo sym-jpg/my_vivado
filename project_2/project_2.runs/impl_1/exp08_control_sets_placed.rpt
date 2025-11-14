@@ -1,0 +1,105 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Tue Nov 14 16:52:55 2023
+| Host         : LAPTOP-1KQBGA1A running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file exp08_control_sets_placed.rpt
+| Design       : exp08
+| Device       : xc7a100t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    27 |
+|    Minimum number of control sets                        |    27 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   112 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    27 |
+| >= 0 to < 4        |    10 |
+| >= 4 to < 6        |     4 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     4 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     5 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              55 |           30 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              76 |           25 |
+| Yes          | No                    | No                     |             403 |          300 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              34 |           18 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+-----------------------------+--------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |        Enable Signal        |           Set/Reset Signal           | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-----------------------------+--------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | mykey/buffer[1]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[2]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[5]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[6]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[0]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[7]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[8]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[3]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[4]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | mykey/buffer[9]_i_1_n_0     |                                      |                1 |              1 |         1.00 |
+|  keyboard_clk  | c1/cnt                      | c1/cnt[3]_i_1_n_0                    |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | mykey/cur_key0              |                                      |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | mykey/cur_key0              | mykey/ndata_reg_0                    |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | mykey/sampling              | mykey/count[3]_i_1_n_0               |                2 |              4 |         2.00 |
+|  keyboard_clk  |                             |                                      |                3 |              7 |         2.33 |
+|  keyboard_clk  | c1/ascii[7]_i_1_n_0         |                                      |                2 |              8 |         4.00 |
+|  keyboard_clk  | c1/backspace_state0         |                                      |                4 |              8 |         2.00 |
+|  vga_clk       | c1/my_ctr/y_cnt             | c1/my_ctr/y_cnt0                     |                5 |             10 |         2.00 |
+|  keyboard_clk  |                             | c1/preindex[11]_i_1_n_0              |                9 |             12 |         1.33 |
+|  keyboard_clk  | c1/index[11]_i_2_n_0        | c1/index[11]_i_1_n_0                 |                8 |             12 |         1.50 |
+|  clk_IBUF_BUFG | mykey/p_0_in                |                                      |                2 |             12 |         6.00 |
+|  keyboard_clk  | c1/wen0_out                 |                                      |                4 |             13 |         3.25 |
+|  vga_clk       |                             |                                      |               11 |             23 |         2.09 |
+|  clk_IBUF_BUFG |                             |                                      |               16 |             25 |         1.56 |
+|  clk_IBUF_BUFG |                             | c1/c2/clkcount[0]_i_1_n_0            |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG |                             | c1/cursur_clk/clkcount[0]_i_1__0_n_0 |                8 |             32 |         4.00 |
+|  keyboard_clk  | c1/ram_index[1][11]_i_1_n_0 |                                      |              279 |            360 |         1.29 |
++----------------+-----------------------------+--------------------------------------+------------------+----------------+--------------+
+
+

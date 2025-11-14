@@ -1,0 +1,7 @@
+ram__GB0
+ram__GB1
+ram__GB2
+ram__GB3
+ram__GB4
+NON_GENOME
+vga__GC0

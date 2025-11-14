@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Sep 12 20:01:50 2023
+# Process ID: 25428
+# Current directory: E:/my_vivado/lab_2_01/lab_2_01.runs/synth_1
+# Command line: vivado.exe -log lab_2_01.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source lab_2_01.tcl
+# Log file: E:/my_vivado/lab_2_01/lab_2_01.runs/synth_1/lab_2_01.vds
+# Journal file: E:/my_vivado/lab_2_01/lab_2_01.runs/synth_1\vivado.jou
+# Running On: LAPTOP-1KQBGA1A, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 16890 MB
+#-----------------------------------------------------------
+source lab_2_01.tcl -notrace

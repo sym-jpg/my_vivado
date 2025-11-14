@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sun Sep 24 11:17:23 2023
+# Process ID: 40544
+# Current directory: E:/my_vivado/clock/clock.runs/synth_1
+# Command line: vivado.exe -log clock.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source clock.tcl
+# Log file: E:/my_vivado/clock/clock.runs/synth_1/clock.vds
+# Journal file: E:/my_vivado/clock/clock.runs/synth_1\vivado.jou
+# Running On: LAPTOP-1KQBGA1A, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 16890 MB
+#-----------------------------------------------------------
+source clock.tcl -notrace

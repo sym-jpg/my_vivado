@@ -1,0 +1,347 @@
+
+*** Running vivado
+    with args -log rv32ip.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source rv32ip.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source rv32ip.tcl -notrace
+create_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1294.164 ; gain = 6.070
+Command: read_checkpoint -auto_incremental -incremental E:/my_vivado/rv32ip/rv32ip.srcs/utils_1/imports/synth_1/rv32ip.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/my_vivado/rv32ip/rv32ip.srcs/utils_1/imports/synth_1/rv32ip.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top rv32ip -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 21112
+WARNING: [Synth 8-6901] identifier 'h' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:150]
+WARNING: [Synth 8-6901] identifier 'h' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:152]
+WARNING: [Synth 8-6901] identifier 'flag' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:208]
+WARNING: [Synth 8-6901] identifier 'imm' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:230]
+WARNING: [Synth 8-6901] identifier 'flag' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:231]
+WARNING: [Synth 8-6901] identifier 'helpa' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:234]
+WARNING: [Synth 8-6901] identifier 'helpb' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:235]
+WARNING: [Synth 8-6901] identifier 'flag' is used before its declaration [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:236]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'rv32ip' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:472]
+INFO: [Synth 8-9937] previous definition of design element 'rv32ip' is here [C:/Users/lenovo/Desktop/rv32ip.v:289]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'regfile' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:683]
+INFO: [Synth 8-9937] previous definition of design element 'regfile' is here [C:/Users/lenovo/Desktop/rv32ip.v:315]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'alu' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:802]
+INFO: [Synth 8-9937] previous definition of design element 'alu' is here [C:/Users/lenovo/Desktop/rv32ip.v:364]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rv32ip' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:22]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:246]
+INFO: [Synth 8-6157] synthesizing module 'control' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:474]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:504]
+INFO: [Synth 8-6155] done synthesizing module 'control' (0#1) [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:474]
+INFO: [Synth 8-6157] synthesizing module 'regfile' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:656]
+INFO: [Synth 8-6155] done synthesizing module 'regfile' (0#1) [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:656]
+INFO: [Synth 8-6157] synthesizing module 'alu' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:685]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:685]
+INFO: [Synth 8-6155] done synthesizing module 'rv32ip' (0#1) [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:22]
+WARNING: [Synth 8-4767] Trying to implement RAM 'regs_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: Write port has constant address. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM "regs_reg" dissolved into registers
+WARNING: [Synth 8-6014] Unused sequential element instr_reg was removed.  [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:173]
+WARNING: [Synth 8-6014] Unused sequential element ID_instr_reg was removed.  [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:196]
+WARNING: [Synth 8-6014] Unused sequential element ID_op_reg was removed.  [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:213]
+WARNING: [Synth 8-6014] Unused sequential element EX_instr_reg was removed.  [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:268]
+WARNING: [Synth 8-7129] Port op[1] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port op[0] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[6] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[4] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[3] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[2] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[1] in module control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port func7[0] in module control is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 1294.164 ; gain = 0.000
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'rextop_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:506]
+WARNING: [Synth 8-327] inferring latch for variable 'rregwr_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:507]
+WARNING: [Synth 8-327] inferring latch for variable 'raluasrc_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:520]
+WARNING: [Synth 8-327] inferring latch for variable 'ralubsrc_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:511]
+WARNING: [Synth 8-327] inferring latch for variable 'raluctr_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:512]
+WARNING: [Synth 8-327] inferring latch for variable 'rbranch_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:508]
+WARNING: [Synth 8-327] inferring latch for variable 'rmemtoreg_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:509]
+WARNING: [Synth 8-327] inferring latch for variable 'rmemwr_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:510]
+WARNING: [Synth 8-327] inferring latch for variable 'rmemop_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:609]
+WARNING: [Synth 8-327] inferring latch for variable 'tless_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:730]
+WARNING: [Synth 8-327] inferring latch for variable 'tzero_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:710]
+WARNING: [Synth 8-327] inferring latch for variable 'flushID_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:400]
+WARNING: [Synth 8-327] inferring latch for variable 'flushIF_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:401]
+WARNING: [Synth 8-327] inferring latch for variable 'PCsrc_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:407]
+WARNING: [Synth 8-327] inferring latch for variable 'imm_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:247]
+WARNING: [Synth 8-327] inferring latch for variable 'h_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:408]
+WARNING: [Synth 8-327] inferring latch for variable 'temp1_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:360]
+WARNING: [Synth 8-327] inferring latch for variable 'temp2_reg' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:374]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:10 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   33 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 6     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
++---XORs : 
+	   2 Input     33 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 46    
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   3 Input 1024 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 19    
+	   8 Input    4 Bit        Muxes := 1     
+	   9 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	  11 Input    4 Bit        Muxes := 1     
+	  11 Input    3 Bit        Muxes := 2     
+	   6 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	  11 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 2     
+	  11 Input    1 Bit        Muxes := 10    
+	   8 Input    1 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 7     
+	  17 Input    1 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 3     
+	  16 Input    1 Bit        Muxes := 3     
+	   6 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'flushEX_reg/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:256]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:256]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:256]
+WARNING: [Synth 8-3332] Sequential element (flushID_reg) is unused and will be removed from module rv32ip.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'flushID_reg__0/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:190]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:190]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:190]
+WARNING: [Synth 8-3332] Sequential element (flushIF_reg) is unused and will be removed from module rv32ip.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'flushIF_reg__0/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:170]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:170]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:170]
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[31]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[30]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[29]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[28]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[27]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[26]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[25]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[24]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[23]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[22]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[21]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[20]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[19]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[18]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[17]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[16]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[15]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[14]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[13]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[12]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[11]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[10]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[9]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[8]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[7]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[6]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[5]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[4]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[3]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[2]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[1]) is unused and will be removed from module rv32ip.
+WARNING: [Synth 8-3332] Sequential element (temp1_reg[0]) is unused and will be removed from module rv32ip.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:37 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:38 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:39 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:45 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:45 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin PCsrc with 1st driver pin 'PCsrc_reg__0/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:154]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin PCsrc with 2nd driver pin 'PCsrc_reg/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:407]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin h with 1st driver pin 'h_reg__0/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:150]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin h with 2nd driver pin 'h_reg/Q' [E:/my_vivado/rv32ip/rv32ip.srcs/sources_1/new/rv32ip.v:408]
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        2|Failed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:45 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:45 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:46 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:46 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     3|
+|2     |CARRY4 |    69|
+|3     |LUT1   |    37|
+|4     |LUT2   |   190|
+|5     |LUT3   |   303|
+|6     |LUT4   |   157|
+|7     |LUT5   |   333|
+|8     |LUT6   |  1779|
+|9     |MUXF7  |   256|
+|10    |FDRE   |  1446|
+|11    |FDSE   |    30|
+|12    |LD     |    87|
+|13    |IBUF   |    66|
+|14    |OBUF   |   135|
++------+-------+------+
+
+Report Instance Areas: 
++------+------------+--------+------+
+|      |Instance    |Module  |Cells |
++------+------------+--------+------+
+|1     |top         |        |  4891|
+|2     |  c         |control |    96|
+|3     |  myalu     |alu     |   675|
+|4     |  myregfile |regfile |  2926|
++------+------------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:46 . Memory (MB): peak = 1294.164 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 16 critical warnings and 74 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:46 . Memory (MB): peak = 1294.164 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:46 . Memory (MB): peak = 1294.164 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.060 . Memory (MB): peak = 1294.164 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 412 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1294.164 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 87 instances were transformed.
+  LD => LDCE: 87 instances
+
+Synth Design complete, checksum: dba7285c
+INFO: [Common 17-83] Releasing license: Synthesis
+29 Infos, 74 Warnings, 16 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:50 . Memory (MB): peak = 1294.164 ; gain = 0.000
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'E:/my_vivado/rv32ip/rv32ip.runs/synth_1/rv32ip.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file rv32ip_utilization_synth.rpt -pb rv32ip_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 12 14:47:55 2023...

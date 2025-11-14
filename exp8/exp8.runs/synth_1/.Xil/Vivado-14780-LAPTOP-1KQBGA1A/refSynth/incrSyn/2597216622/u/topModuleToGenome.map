@@ -1,0 +1,3 @@
+exp08: exp08__GC0, vga, 
+vga: vga__GC0, ram, 
+ram: ram__GB4, ram__GB3, ram__GB2, ram__GB1, ram__GB0, 

@@ -1,0 +1,11 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/my_vivado/kb/kb.srcs/sources_1/new/kb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module keyboard
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'cur_key' is not allowed [E:/my_vivado/kb/kb.srcs/sources_1/new/kb.v:37]
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'key_count' is not allowed [E:/my_vivado/kb/kb.srcs/sources_1/new/kb.v:38]
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'ascii_key' is not allowed [E:/my_vivado/kb/kb.srcs/sources_1/new/kb.v:48]
+WARNING: [VRFC 10-8497] literal value 'b11111111 truncated to fit in 7 bits [E:/my_vivado/kb/kb.srcs/sources_1/new/kb.v:106]
+INFO: [VRFC 10-311] analyzing module ps2_keyboard
+INFO: [VRFC 10-311] analyzing module scancode_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/my_vivado/kb/kb.srcs/sim_1/new/test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module keyboard_sim
+INFO: [VRFC 10-311] analyzing module ps2_keyboard_model

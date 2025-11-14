@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/my_vivado/lab_01_2/lab_01_2.srcs/sources_1/new/lab_01_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_2
+INFO: [VRFC 10-311] analyzing module bcd7seg
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/my_vivado/lab_01_2/lab_01_2.srcs/sim_1/new/lab_01_2_test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lab_01_2_test

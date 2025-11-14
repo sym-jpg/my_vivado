@@ -1,0 +1,2 @@
+Breakpoint File Version 1.0
+145,true,"C:/Users/lenovo/Desktop/cpu_pipebatch/cpu_pipebatch/testbench_cpu.v"
